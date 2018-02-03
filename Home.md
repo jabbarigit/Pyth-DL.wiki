@@ -18,6 +18,15 @@ The main feature of this lab is basicness of the coding. In this lab, we used a 
 ## Configuration
 The configuration environment is python 3 as the interpreter and the IDE used in this lab is pycharm.  
 ## Input/output (screenshots)
+### PART1
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab-1/PIC/PART1.png)
+### PART2
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab-1/PIC/PART2.png)
+### PART3
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab-1/PIC/PART3.png)
+### PART4
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab-1/PIC/PART4.png)
+
 ## Explain the implementation including code snippet
 For each part I did use different implementation; for example:
 ### Part-1 I use a loop to check the entered phrase if it is meeting the list of the rules:
@@ -27,15 +36,17 @@ For each part I did use different implementation; for example:
 * check if it has at least one lowercase[a-z]
 * check if it has at least one uppercase character[A-Z]
 
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab-1/PIC/SN-1.png)
+
 ### Part-2 
 In this, art I needed to use math library to help me figure out the middle words because I had problem-solving it at the beginning especially when the words in the sentence is even. I split the words in the sentence then count the words then to find the middle words I divide the middle into min and max value in the case of an even number then print them both to be the middle words. In the case of, odd it has no problems to find the middle word. The next two section of this part I didn’t need to use if condition as the first one. I just len() function to find the longest word and I used [::-1] to print the sentence in reverse order. 
-
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab-1/PIC/SN2.png)
 ### Part 3.
 This part of the lab is to find triplets in the list which gives the sum of zero, to do such I needed to define three variables x, y, and z, then for each variable, e it will be representing the list of numbers. Then each variable each will check on other values until we meet the condition x+y+z=0. If the condition did not meet it will move to the other condition which is print the sum of zero not found. 
-
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab-1/PIC/SN3.png)
 ### Part 4
 In this part we have a list of students who are attending class “Python” and another list of students who are attending class “Web Application” and we need to find who adding both classes and who is not. I used a loop to pick each name from python and compare it to the list on web application students’ list. If the match found in both then it prints it out, and then go back again do the same process again with the second name until the list is done. Then for finding the none common name, we use the condition in which if the name is not found to be matching from python class with the web application. 
-
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab-1/PIC/SN4.png)
 ## Explain the deployment
 The deployment in each part was done in a couple of steps: 
 * Reading the scenarios or the problems and understand it 
