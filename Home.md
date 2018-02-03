@@ -1,7 +1,7 @@
 Welcome to the COMP-SCI 5590 Pyth-DL wiki!
 
 
-### Python Lab 1
+# Python Lab 1
 
 ## Author
 Abdoh Jabbari
@@ -20,20 +20,20 @@ The configuration environment is python 3 as the interpreter and the IDE used in
 ## Input/output (screenshots)
 ## Explain the implementation including code snippet
 For each part I did use different implementation; for example:
-# Part-1 I use a loop to check the entered phrase if it is meeting the list of the rules:
+### Part-1 I use a loop to check the entered phrase if it is meeting the list of the rules:
 * check if the length of range 6-16 characters
 * check if it has at least one number
 * check if it has one special character in [$@!*]'''
 * check if it has at least one lowercase[a-z]
 * check if it has at least one uppercase character[A-Z]
 
-# Part-2 
-In this, art I needed to use math library to help me figure out the middle words because I had problem solving it at the beginning especially when the words in the sentence is even. I split the words in the sentence then count the words then to find the middle words I divide the middle into min and max value in the case of even number then print them both to be the middle words. In the case of, odd it has no problems to find the middle word. The next two section of this part I didn’t need to use if condition as the first one. I just len() function to find the longest word and I used [::-1] to print the sentence in reverse order. 
+### Part-2 
+In this, art I needed to use math library to help me figure out the middle words because I had problem-solving it at the beginning especially when the words in the sentence is even. I split the words in the sentence then count the words then to find the middle words I divide the middle into min and max value in the case of an even number then print them both to be the middle words. In the case of, odd it has no problems to find the middle word. The next two section of this part I didn’t need to use if condition as the first one. I just len() function to find the longest word and I used [::-1] to print the sentence in reverse order. 
 
-# Part 3.
+### Part 3.
 This part of the lab is to find triplets in the list which gives the sum of zero, to do such I needed to define three variables x, y, and z, then for each variable, e it will be representing the list of numbers. Then each variable each will check on other values until we meet the condition x+y+z=0. If the condition did not meet it will move to the other condition which is print the sum of zero not found. 
 
-# Part 4
+### Part 4
 In this part we have a list of students who are attending class “Python” and another list of students who are attending class “Web Application” and we need to find who adding both classes and who is not. I used a loop to pick each name from python and compare it to the list on web application students’ list. If the match found in both then it prints it out, and then go back again do the same process again with the second name until the list is done. Then for finding the none common name, we use the condition in which if the name is not found to be matching from python class with the web application. 
 
 ## Explain the deployment
@@ -47,7 +47,7 @@ The deployment in each part was done in a couple of steps:
 ## Limitation
 The limitation in this lab could be the basicness of writing my code and for sure there are a lot better codes than I have in this lab.    
 ## References
-I have used couple of resources such github, stackoverflow, teamtreehouse, and python official webpage, to get this lab done. I also watched a couple of videos to manage to get through with this lab. Below is the list of those references:
+I have used a couple of resources such Github, StackOverflow, teamtreehouse, and python official webpage, to get this lab done. I also watched a couple of videos to manage to get through with this lab. Below is the list of those references:
 1. http://www.programmingforums.org/thread27655.html
 1. https://github.com/fnl/segtok
 1. http://www.pythonforbeginners.com/basics/string-manipulation-in-python
