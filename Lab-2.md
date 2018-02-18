@@ -1,9 +1,9 @@
-* # Author
+## Author
 ### Abdoh Jabbri 
 ### University of Missouri-Kansas City 
-* # # Objective
+## Objective
 The main objective of this work is mainly focusing on to be more familiar with python programming built-in functions such as, sets, dictionaries, and class (OOP). Also, to get familiar with some other libraries and packages that are not built-in and needed to be downloaded such as numpy.
-* # # Features
+## Features
 This part of the report will explain each code general features: 
 * ### Code-1:
 The feature in this code is to use a dictionary to create a bookstore and in this code Keys are representing Books name, Values are representing the Books’ prices. Every time the user is searching for a book based on the price, the user can specify the minimum and the maximum range of the price then based on the entry the list within the range will be listed with its price. In this code For looping along with if the condition were used the check the availabilities in the dictionary list.  
@@ -16,7 +16,26 @@ In this code we used Numpy package that we installed, to create random numbers a
 ##  Configuration
 The configuration environment used in this work is Python 3.6 with IDE Pycharm Community 2017.3. on Windows 10 pro, system. 
 
-* # # Input/output (screenshots)
+## Input/output (screenshots)
 
-* ### ![](Pyth-DL/Lab_2/Pics/Cod2.PNG)Code1
+### Code-1:
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab_2/Pics/Code1.PNG)
+
+### Code2 
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab_2/Pics/Cod2.PNG)
+Outputs### 
+### Edit Contact by name
+
+
+### Display Contact by name:
+
+
+### Display Contact by Number:
+
+
+### Exit:
+
+
+### Code3
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/Lab_2/Pics/Code3RPNG.PNG)
 
