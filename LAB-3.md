@@ -66,6 +66,28 @@ Install and configure Spyder 3.2.4 as Python IDL
 ### k nearest neighbor algorithm
 ![](https://github.com/jabbarigit/Pyth-DL/blob/master/LAB3_Doc/pics/Cod4_1.PNG)
 ![](https://github.com/jabbarigit/Pyth-DL/blob/master/LAB3_Doc/pics/Cod4_2.PNG)
+
+Implementation including the code snippet
+## Code1: Linear Discriminant Analysis (LDA)
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/LAB3_Doc/snip/1_1.PNG)
+
+in this code is to import multiple library and classes from those libraries such as numpy, pandas, and sklearn libraries and the classes such as Linear Discriminant Analysis, and train_test_split. In this part, splitting the dataset to training and testing sets, and split the data to 20% testing data, 80% training data to check the different can happened between the training sets and machine learning testing sets. 
+
+## Code2: Support Vector Machine classification (SVM)
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/LAB3_Doc/snip/2.PNG)
+In this code, we just imported one library learn and two classes SVM, datasets, metrics, and train_test_spli. First, we loaded datasets.load_digits from skylearn, and then we split the dataset to training and testing sets and also we split the data into 20% testing data, 80% training data. Then we apply SVC with Linear kernel and with RBF kernel. Then we compare the accuracy of the model on both models.  
+
+## Code3: Summarize a text file using natural language processing (nltk)
+In this code, we worked on importing text file and using natural language processing (nltk), to get into the text file and bring out multiple functions such as reading the text and then apply lemmatization on the words, using the bigram on the text, calculating the word frequency, and choosing top five bi-grams that has been repeated most. 
+### PartA
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/LAB3_Doc/snip/3_1.PNG)
+### PartB
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/LAB3_Doc/snip/3_2.PNG)
+## Code4: k Nearest neighbor algorithm
+![](https://github.com/jabbarigit/Pyth-DL/blob/master/LAB3_Doc/snip/4.PNG)
+In this code we imported K Neighbors Classifier from sklearn library, to apply k nearest neighbor algorithm into our code to find the K accuracy, and how would changing the value of K could affect the accuracy.   
+
+
 ## Limitation
 The limitation is this lab was in some case where the modules are not very clear on why we got certain results and the algorithms behind each class models are not easy to understand. 
 ## References
